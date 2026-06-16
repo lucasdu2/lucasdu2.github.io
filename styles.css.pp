@@ -2,7 +2,7 @@
 
 ◊(define inner 1)
 ◊(define edge (* inner 2))
-◊(define fontsize 18)
+◊(define fontsize 16)
 ◊(define bgcolor "#F2F0EF")
 ◊(define highlightcolor "#fca199")
 ◊(define linkcolor "#A2574F")
@@ -13,7 +13,7 @@
 ◊(define h1-ratio 2.0)
 ◊(define h2-ratio 1.5)
 ◊(define h3-ratio 1.2)
-◊(define footer-ratio 0.6)
+◊(define footer-ratio 0.65)
 ◊(define nav-ratio 0.8)
 ◊(define multiplier 1.4)
 
