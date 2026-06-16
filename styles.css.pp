@@ -183,6 +183,7 @@ header {
 
 header nav {
   font-size: 1em;
+  padding-top: 0.2em;
 }
 
 header nav a {
@@ -193,7 +194,7 @@ header nav a {
   padding: 0.1em 0.5em;
   background-color: #949392;
   border: 1px solid #66615E;
-  box-shadow: 3px 3px;
+  box-shadow: 4px 4px;
   margin-right: 1em;
 }
 
