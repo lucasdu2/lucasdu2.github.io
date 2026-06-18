@@ -82,8 +82,8 @@ Take a bit to think about why all these rules are true and how the first two rel
 
 Now, here's a bit of Racket code that implements both the propagation logic and the overall BCP step of DPLL. Note that there are some differences from the pseudocode given earlier, primarily because we want to ◊strong{save our assignments}. It's nice to get a constructive satisfying assignment when a formula is satisfiable --- for example, it will let us get an actual solution to a Sudoku puzzle (as opposed to simply saying whether the puzzle can be solved).
 ◊highlight['racket #:python-executable "python3" #:line-numbers? #t]{
-;; NOTE: sign must be a boolean (#t or #f). #f means negation. var should be
-;; represented by an arbitrary positive integer.
+;; NOTE: sign must be a boolean (#t or #f). #f means negation. var should
+;; be represented by an arbitrary positive integer.
 (struct lit (sign var) #:transparent)
 
 ;; propagate-assignment takes an assignment to a variable and
@@ -117,7 +117,7 @@ Now, here's a bit of Racket code that implements both the propagation logic and 
         (bcp-results cnf assignments)
         (let* ([l (first found-unit)]
                [v (lit-var l)])
-          ;; NOTE: The implied variable assignment will always be (lit-sign l)
+          ;; NOTE: The implied assignment will always be (lit-sign l)
           (bcp
            (propagate-assignment v (lit-sign l) cnf)
            (cons (cons v (lit-sign l)) assignments))))))

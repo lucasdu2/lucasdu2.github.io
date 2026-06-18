@@ -90,8 +90,8 @@ MathJax = {
 <span class="normal">36</span>
 <span class="normal">37</span>
 <span class="normal">38</span>
-<span class="normal">39</span></pre></div></td><td class="code"><div><pre><span></span><span class="c1">;; NOTE: sign must be a boolean (#t or #f). #f means negation. var should be</span>
-<span class="c1">;; represented by an arbitrary positive integer.</span>
+<span class="normal">39</span></pre></div></td><td class="code"><div><pre><span></span><span class="c1">;; NOTE: sign must be a boolean (#t or #f). #f means negation. var should</span>
+<span class="c1">;; be represented by an arbitrary positive integer.</span>
 <span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="n">lit</span><span class="w"> </span><span class="p">(</span><span class="n">sign</span><span class="w"> </span><span class="n">var</span><span class="p">)</span><span class="w"> </span><span class="kd">#:transparent</span><span class="p">)</span>
 
 <span class="c1">;; propagate-assignment takes an assignment to a variable and</span>
@@ -125,7 +125,7 @@ MathJax = {
 <span class="w">        </span><span class="p">(</span><span class="n">bcp-results</span><span class="w"> </span><span class="n">cnf</span><span class="w"> </span><span class="n">assignments</span><span class="p">)</span>
 <span class="w">        </span><span class="p">(</span><span class="k">let*</span><span class="w"> </span><span class="p">([</span><span class="n">l</span><span class="w"> </span><span class="p">(</span><span class="nb">first</span><span class="w"> </span><span class="n">found-unit</span><span class="p">)]</span>
 <span class="w">               </span><span class="p">[</span><span class="n">v</span><span class="w"> </span><span class="p">(</span><span class="n">lit-var</span><span class="w"> </span><span class="n">l</span><span class="p">)])</span>
-<span class="w">          </span><span class="c1">;; NOTE: The implied variable assignment will always be (lit-sign l)</span>
+<span class="w">          </span><span class="c1">;; NOTE: The implied assignment will always be (lit-sign l)</span>
 <span class="w">          </span><span class="p">(</span><span class="n">bcp</span>
 <span class="w">           </span><span class="p">(</span><span class="n">propagate-assignment</span><span class="w"> </span><span class="n">v</span><span class="w"> </span><span class="p">(</span><span class="n">lit-sign</span><span class="w"> </span><span class="n">l</span><span class="p">)</span><span class="w"> </span><span class="n">cnf</span><span class="p">)</span>
 <span class="w">           </span><span class="p">(</span><span class="nb">cons</span><span class="w"> </span><span class="p">(</span><span class="nb">cons</span><span class="w"> </span><span class="n">v</span><span class="w"> </span><span class="p">(</span><span class="n">lit-sign</span><span class="w"> </span><span class="n">l</span><span class="p">))</span><span class="w"> </span><span class="n">assignments</span><span class="p">))))))</span>
