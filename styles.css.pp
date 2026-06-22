@@ -203,7 +203,7 @@ header nav a:hover {
 }
 
 .portrait {
-  width: 8.8em;
+  width: 10.5em;
   float: left;
   margin-right: 1.5em;
   border: 1px solid ◊|bordercolor|;
