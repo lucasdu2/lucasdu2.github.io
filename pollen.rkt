@@ -20,6 +20,8 @@
                #:txexpr-elements-proc decode-paragraphs
                #:string-proc (compose1 smart-quotes smart-dashes)))))
 
+(define email "lzdu ∊ cs [dot] cornell [dot] edu")
+
 ;; tags for primary page
 (define title (default-tag-function 'h1))
 (define section (default-tag-function 'h2))
