@@ -4,7 +4,16 @@
 
 I like ◊strong{programming languages}, ◊strong{formal methods}, and applications of techniques from these areas to (concurrency ∪ distribution) and (security ∪ privacy). I aim to develop mathematically principled, language-oriented tools and abstractions for building ◊em{provably correct}, ◊em{efficient}, ◊em{flexible}, and ◊em{simple} software, preferably ◊em{by-construction}.
 
+◊section{Research}
+My research interests are broadly in the theory, design, and implementation of programming languages, as well as the study of the formal semantics and logics that underpin realistic, foundational software systems. Currently, these interests revolve around two (related) axes.
+◊items{
+  ◊item{Enforceable policy languages and formal notions of security/privacy for agentic systems.}
+  ◊item{Quantitative, resource-aware formal reasoning about distributed streaming systems, and associated languages and type systems.}
+}
+
+
 ◊small-section{Service and Activities}
+◊em{Student Volunteer} at ◊link["https://popl27.sigplan.org/"]{POPL 2027}
 ◊em{Artifact Evaluation} for ◊link["https://conf.researchr.org/track/splash-2026/oopsla-2026"]{OOPSLA 2026}
 ◊em{Summer School} at ◊link["https://www.cs.uoregon.edu/research/summerschool/summer25/"]{OPLSS 2025} and ◊link["https://spli.scot/splv/2025-edinburgh/"]{SPLV 2025}
 
