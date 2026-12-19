@@ -9,6 +9,8 @@
 ◊(define hovercolor "#ED2100")
 ◊(define bordercolor "#222021")
 ◊(define accentcolor "#E2522F")
+◊(define altcolor "#AA22FF")
+◊(define altcolorlight "#f5e6ff")
 ◊(define bodywidth 42)
 ◊(define h1-ratio 2.0)
 ◊(define h2-ratio 1.5)
@@ -152,10 +154,6 @@ code {
   font-size: 1em;
 }
 
-alt-color-text {
-  color: #AA22FF;
-}
-
 aside {
   padding: 1em;
   font-size: 0.9em;
@@ -169,6 +167,26 @@ aside {
   font-weight: 600;
   border-top: 8px solid #fb7367;
   background: ◊|highlightcolor|;
+}
+
+details.reveal {
+  margin: 3px 0;
+}
+
+details.reveal > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+details.reveal > .reveal-body {
+  margin-top: 0.5em;
+  padding-left: 1em;
+  padding-top: 0.3em;
+  padding-bottom: 0.3em;
+  padding-right: 0.3em;
+  border-left: 3px solid ◊|altcolor|;
+  background: ◊|altcolorlight|;
+  font-size: 0.9em;
 }
 
 header {
@@ -203,7 +221,7 @@ header nav a:hover {
 }
 
 .portrait {
-  width: 10.5em;
+  width: 8.8em;
   float: left;
   margin-right: 1.5em;
   border: 1px solid ◊|bordercolor|;

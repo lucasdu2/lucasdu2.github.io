@@ -2,15 +2,12 @@
 
 ◊portrait["assets/myface.jpg" "a picture of my face"] I am a PhD student in computer science at ◊link["https://pl.cs.cornell.edu/"]{Cornell University}, advised by ◊link["https://alexandrasilva.org/"]{Alexandra Silva}. I am supported by the ◊link["https://www.nsf.gov/cise/graduate-fellowships"]{NSF CISE Graduate Fellowship}. Previously, I was an MS student at ◊link["https://cs.ucdavis.edu/graduate/graduate-group"]{UC Davis}, advised by ◊link["https://web.cs.ucdavis.edu/~cdstanford/"]{Caleb Stanford}. I worked for a few years on cloud storage at ◊link["https://innovation.ebayinc.com/tech/engineering/"]{eBay} and completed a BS at ◊link["https://cs.uchicago.edu/"]{UChicago}.
 
-I like ◊strong{programming languages}, ◊strong{formal methods}, and applications of techniques from these areas to (concurrency ∪ distribution) and (security ∪ privacy). I aim to develop mathematically principled, language-oriented tools and abstractions for building ◊em{provably correct}, ◊em{efficient}, ◊em{flexible}, and ◊em{simple} software, preferably ◊em{by-construction}.
+I like ◊strong{programming languages}, ◊strong{formal methods}, and their applications to (concurrency ∪ distribution) and (security ∪ privacy). I aim to develop language-oriented tools and abstractions for building ◊em{simple}, ◊em{flexible}, and ◊em{efficient} software, with ◊em{provable guarantees}.
 
 ◊section{Research}
 My research interests are broadly in the theory, design, and implementation of programming languages, as well as the study of the formal semantics and logics that underpin realistic, foundational software systems. Currently, these interests revolve around two (related) axes.
-◊items{
-  ◊item{Enforceable policy languages and formal notions of security/privacy for agentic systems.}
-  ◊item{Quantitative, resource-aware formal reasoning about distributed streaming systems, and associated languages and type systems.}
-}
-
+◊reveal["Languages and formal semantics for agentic security"]{Agentic systems still suffer (and may always suffer) from security and privacy risks, e.g., indirect prompt injection or control-flow hijacking, since they are continuously required to make autonomous decisions based on potentially untrusted data. I am interested in formal, principled, and precise approaches to specifying and enforcing security (and privacy) in agentic systems, drawing upon ideas from language-based security and runtime verification.}
+◊reveal["Performance- and resource-aware languages for streaming systems"]{Distributed streaming systems underpin lots of foundational infrastructure, but are hard to get right, both in terms of functional correctness and also in terms of quantitative behavior, such as their performance and resource usage. I am interested in language designs and type systems that enable ◊em{quantitative} and ◊em{temporal} formal reasoning about distributed streaming programs, e.g., about their throughput, latency, and memory consumption, while also providing deeper functional correctness guarantees.}
 
 ◊small-section{Service and Activities}
 ◊em{Student Volunteer} at ◊link["https://popl27.sigplan.org/"]{POPL 2027}

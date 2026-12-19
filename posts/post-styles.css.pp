@@ -46,6 +46,12 @@ h3 {
   border-bottom: 1px dotted ◊|bordercolor|;
 }
 
+blockquote {
+  padding: 1em;
+  border-left: 2px solid #A2574F;
+  background: #eedddb;
+}
+
 .post-date {
   margin: 0;
   font-family: "Iosevka", monospace;

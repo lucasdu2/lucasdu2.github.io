@@ -8,6 +8,13 @@
 (provide highlight)
 (provide root)
 
+;; treat <details>/<summary> as block tags so decode-paragraphs
+;; doesn't wrap <summary> in a <p> (it must be <details>' first child)
+(module setup racket/base
+  (require pollen/setup)
+  (provide (all-defined-out))
+  (define block-tags (append '(details summary) default-block-tags)))
+
 ;; footnotes ref: https://thenotepad.org/posts/pollen-footnotes-approach.html
 (define (root . elements)
   `(,@(txexpr `root
@@ -44,3 +51,8 @@
 (define (link url text) `(a ((href ,url)(target "_blank")(rel "noopener noreferrer")) ,text))
 (define divider '(hr))
 (define callout (default-tag-function 'div #:class "callout"))
+
+;; collapsible hide/reveal block (pure HTML via <details>/<summary>)
+;; usage: ◊reveal["Summary text"]{Hidden content...}
+(define (reveal summary-text . content)
+  `(details ((class "reveal")) (summary ,summary-text) (div ((class "reveal-body")) ,@content)))
